@@ -1,5 +1,9 @@
 # 糖尿病智能问答系统
 
+**本仓库采用MITNC开源许可，不对Anthropic及其相关联的企业、组织、个人授权！写得再简陋的项目也是代码数据，我无法容忍它被反人类组织使用！**  
+
+**This repository is licensed under MITNC and does not authorize Anthropic or any affiliated entities, organizations, or individuals! Any use of this repository by anti-human organizations is strictly prohibited!**  
+
 本项目是一个面向糖尿病场景的智能问答与用户健康指标管理系统，是对 [基于知识图谱的糖尿病智能健康处方系统](https://github.com/ZBX05/Intelligent-Health-Prescription-System) 的二次开发，用于学习 Agent 系统。系统采用 Flask + LangChain Agent 架构，融合 Neo4j 知识图谱检索与关系型数据库中的用户身体指标数据，支持对话问答、历史记录、账户管理、身体指标维护和图谱可视化。
 
 ## 核心功能
